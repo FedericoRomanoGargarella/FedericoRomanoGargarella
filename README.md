@@ -36,9 +36,9 @@ My main interests include business analytics, e-commerce growth, KPI systems, ex
 
 ## Focus Areas
 
-- Business Analytics  
-- Data-driven Strategy  
-- E-commerce Growth  
-- KPI & Dashboarding  
-- SQL / Python Analytics  
-- Digital Transformation  
+- Business Analytics
+- Product & Growth Analytics
+- E-commerce and Marketplace Analytics
+- KPI Systems & Dashboarding
+- Experimentation and Funnel Optimization
+- SQL / Python / R Analytics
