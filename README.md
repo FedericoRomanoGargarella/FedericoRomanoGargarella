@@ -1,44 +1,30 @@
-# Hi there, I'm Federico Romano Gargarella! 👋
+# Federico Romano Gargarella
 
-**Management & Computer Science student @ LUISS**  
-Bridging the gap between **business, technology and data**.
+**Management & Computer Science graduate, LUISS | Product, technology & growth**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/federicoromanogargarella)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto:federicoromanogargarella@gmail.com)
+I am interested in how teams turn customer problems into useful products. My background spans technology strategy, startup growth, entrepreneurship and data analysis. I use Python, SQL, analytics and rapid prototyping to test ideas and support product decisions.
 
----
+[LinkedIn](https://www.linkedin.com/in/federicoromanogargarella/) · [Portfolio](https://federicoromanogargarella.github.io/)
 
-## About Me
+## Selected work
 
-I'm a Management & Computer Science student at LUISS, interested in business analytics, technology and data-driven decision-making.
+| Project | Problem and approach |
+| --- | --- |
+| [Student Performance Analytics Application](https://github.com/FedericoRomanoGargarella/student-performance-sql-analytics-dashboard) | Team-built Python GUI with automated ETL, normalized MySQL database and interactive analytical queries. |
+| [Oral-B Geo-Analytics](https://github.com/FedericoRomanoGargarella/oralb-geoanalytics-store-targeting) | Store activation prioritization using predictive modeling, unit economics and Power BI; 124 recommended stores and €124k projected profit. |
+| [Computational Finance](https://github.com/FedericoRomanoGargarella/computational-finance-portfolio-optimization) | Academic team project on portfolio allocation, constraints and out-of-sample risk-return evaluation. My contribution focused on optimization, evaluation and interpretation. |
+| [Madrid Air Quality Pipeline](https://github.com/FedericoRomanoGargarella/madrid-air-quality-analytics-pipeline) | Team-built reproducible Python workflow for data quality, imputation, multiprocessing and forecasting. |
 
-I enjoy turning business problems into measurable insights through SQL, Python, dashboards and analytics projects.
+These are academic and team projects; their repositories document the methodology, outputs and available contribution details.
 
-My main interests include business analytics, e-commerce growth, KPI systems, experimentation and digital strategy.
+## Focus areas
 
----
+- Product discovery, customer feedback and functional requirements
+- Growth analytics, experimentation and go-to-market automation
+- Python, SQL, MySQL, relational databases and data pipelines
+- Machine learning, analytical dashboards and decision support
+- Technology strategy and entrepreneurship
 
-## Tech & Tools
+## Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
----
-
-## Focus Areas
-
-- Business Analytics
-- Product & Growth Analytics
-- E-commerce and Marketplace Analytics
-- KPI Systems & Dashboarding
-- Experimentation and Funnel Optimization
-- SQL / Python / R Analytics
+Python · SQL · MySQL · R · pandas · NumPy · scikit-learn · Power BI · Git
